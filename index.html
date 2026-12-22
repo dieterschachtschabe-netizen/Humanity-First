@@ -10,7 +10,7 @@
 :root{--ink:#172b3a;--blue:#123d70;--green:#4b9b35;--orange:#f28a13;--paper:#f5f7f6}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:17px/1.65 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--paper)}
 header{padding:16px max(5vw,20px);background:#fff;border-bottom:1px solid #e4e9e7;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
-.brand{color:var(--blue);font-weight:850;letter-spacing:.055em;font-size:clamp(20px,2.4vw,27px)}nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:15px}
+.brand{color:var(--blue);font-weight:850;letter-spacing:.055em;font-size:clamp(20px,2.4vw,27px);display:flex;align-items:center;gap:10px}.brand img{width:48px;height:48px;object-fit:contain}nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:15px}
 main{max-width:980px;margin:auto;padding:0 24px}.hero{padding:70px 0 58px;text-align:center}.eyebrow{color:var(--green);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
 h1{font-size:clamp(38px,7vw,68px);line-height:1.05;margin:14px 0 18px;letter-spacing:-.04em}.lead{font-size:clamp(20px,3vw,25px);max-width:760px;margin:0 auto 28px;color:#405564}
 .rule{width:90px;height:5px;border-radius:8px;background:linear-gradient(90deg,var(--blue) 0 33%,var(--green) 33% 66%,var(--orange) 66%);margin:28px auto}
@@ -20,8 +20,8 @@ footer{background:#eaf0ed;padding:26px 24px;text-align:center;font-size:14px;col
 </style>
 </head>
 <body>
-<header><div class="brand">HUMANITY FIRST</div>
-<nav aria-label="Navigation"><a href="#de">Deutsch</a><a href="#en">English</a><a href="#grundsaetze">Grundsätze</a></nav></header>
+<header><div class="brand"><img src="logo.svg" alt="" width="48" height="48">HUMANITY FIRST</div>
+<nav aria-label="Navigation"><a href="#de">Deutsch</a><a href="#en">English</a><a href="#grundsaetze">Grundsätze</a><a href="datenschutz.html">Datenschutz</a></nav></header>
 <main>
 <section class="hero" id="de"><div class="eyebrow">Eine unabhängige Initiative</div><h1>Der Mensch muss<br>im Mittelpunkt bleiben.</h1>
 <p class="lead">Technischer Fortschritt braucht menschliche Verantwortung. Künstliche Intelligenz soll dem Leben dienen – nicht umgekehrt.</p><div class="rule"></div>
@@ -40,5 +40,5 @@ footer{background:#eaf0ed;padding:26px 24px;text-align:center;font-size:14px;col
 <p>We are an independent, non-partisan initiative opening an international conversation about shaping our shared future with dignity, peace, truth and responsibility.</p>
 <p>We believe AI needs transparency, clear rules and meaningful human oversight. The benefits of new technologies should reach society as a whole, not only a privileged few.</p>
 <p><strong>Who owns the future – and who should benefit from its progress?</strong></p></section>
-</main><footer>Humanity First – eine unabhängige Initiative<br>Eine unabhängige Initiative · Für Menschenwürde, Frieden und verantwortungsvolle Technologie</footer>
+</main><footer>Humanity First – eine unabhängige Initiative<br>Eine unabhängige Initiative · Für Menschenwürde, Frieden und verantwortungsvolle Technologie<br><a href="datenschutz.html">Datenschutzhinweise</a></footer>
 </body></html>
