@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">Humanity First – Zeichen</title><desc id="desc">Zwei stilisierte Menschen unter einem schützenden Bogen, flankiert von grünen Blättern.</desc>
+<path d="M66 303a190 190 0 0 1 380 0" fill="none" stroke="#123d70" stroke-width="16" stroke-linecap="round"/>
+<path d="M132 177a145 145 0 0 1 248 0" fill="none" stroke="#f28a13" stroke-width="12" stroke-linecap="round"/>
+<circle cx="252" cy="214" r="34" fill="#123d70"/><path d="M252 257c-35 0-69 19-91 46l-35 43 63-17 26 111h74l25-111 62 17-35-43c-22-27-54-46-89-46z" fill="#123d70"/>
+<circle cx="174" cy="291" r="23" fill="#123d70"/><path d="M174 320c-25 0-48 14-63 34l-22 30 43-12 20 68h46l19-68 42 12-24-30c-14-20-36-34-61-34z" fill="#123d70"/>
+<path d="M66 319c28 53 73 79 133 83-34-38-79-61-133-83zM446 319c-28 53-73 79-133 83 34-38 79-61 133-83z" fill="#4b9b35"/>
+<path d="M68 443c85-43 174-44 264-7 39 16 77 19 112 8-83-60-190-76-296-42-34 11-61 25-80 41z" fill="none" stroke="#123d70" stroke-width="12" stroke-linecap="round"/>
+<path d="M120 467c74-39 150-45 226-17" fill="none" stroke="#4b9b35" stroke-width="10" stroke-linecap="round"/>
+<path d="M233 480c62-28 124-31 185-8" fill="none" stroke="#f28a13" stroke-width="9" stroke-linecap="round"/>
+</svg>
